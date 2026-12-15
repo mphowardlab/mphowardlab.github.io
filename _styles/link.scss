@@ -2,11 +2,15 @@
 ---
 
 a {
-  color: var(--text);
-  transition-property: color;
+  color: var(--primary);
+  transition: color var(--transition);
   overflow-wrap: break-word;
 }
 
 a:hover {
-  color: var(--primary);
+  color: var(--text);
+}
+
+a:not([href]) {
+  color: var(--text);
 }
