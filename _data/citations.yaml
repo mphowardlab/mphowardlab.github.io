@@ -1,5 +1,89 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1063/5.0357346
+  title: Approximation of anisotropic pairwise interactions for charged objects using
+    multivariate polynomials and a multipole expansion
+  authors:
+  - Mohammadreza Fakhraei
+  - Dylan McElheny
+  - Chris A. Kieslich
+  - Michael P. Howard
+  publisher: The Journal of Chemical Physics
+  date: '2026-12-14'
+  link: https://doi.org/hcw9f7
+  orcid: 0000-0002-9561-4165
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1063/5.0347528
+  title: "Axial dispersion in dilute solutions of linear and branched polymers in\
+    \ parallel-plate and expansion\u2013contraction microchannels"
+  authors:
+  - C. Levi Petix
+  - Tzortzis Koulaxizis
+  - Griffin D. Overton
+  - Antonia Statt
+  - Michael P. Howard
+  publisher: The Journal of Chemical Physics
+  date: '2026-09-16'
+  link: https://doi.org/hcw9f8
+  orcid: 0000-0002-9561-4165
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acs.langmuir.6c03727
+  title: 'Controlling
+
+    Porosity in Supraparticles Composed of
+
+    Colloidal Rods and Spheres'
+  authors:
+  - Kritika Kritika
+  - Michael P. Howard
+  - Arash Nikoubashman
+  publisher: Langmuir
+  date: '2026-08-31'
+  link: https://doi.org/hcw9f9
+  orcid: 0000-0002-9561-4165
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1063/5.0339394
+  title: Simulating hydrodynamic interactions in colloidal suspensions using multiparticle
+    collision dynamics with rigid-body constraints
+  authors:
+  - Michaela Bush
+  - Jeremy C. Palmer
+  - Michael P. Howard
+  publisher: The Journal of Chemical Physics
+  date: '2026-07-23'
+  link: https://doi.org/hcw9gb
+  orcid: 0000-0002-9561-4165
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1021/acsmacrolett.6c00205
+  title: Mobile Grafts Allow Polymers to Escape Confinement
+  authors:
+  - Shivraj B. Kotkar
+  - Michael P. Howard
+  - Arash Nikoubashman
+  - Jacinta C. Conrad
+  - Jeremy C. Palmer
+  - Ryan Poling-Skutvik
+  publisher: ACS Macro Letters
+  date: '2026-05-26'
+  link: https://doi.org/hcw9gc
+  orcid: 0000-0002-9561-4165
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1063/5.0332320
+  title: Transport properties of monodisperse and bidisperse hard-sphere colloidal
+    suspensions from multiparticle collision dynamics simulations
+  authors:
+  - Michael P. Howard
+  publisher: The Journal of Chemical Physics
+  date: '2026-05-15'
+  link: https://doi.org/hb4p6k
+  orcid: 0000-0002-9561-4165
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1063/5.0318270
   title: Approximation of forces and torques from anisotropic pairwise interactions
     using multivariate polynomials
@@ -446,7 +530,9 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1021/acs.nanolett.0c01311
-  title: Universal Gelation of Metal Oxide Nanocrystals via Depletion Attractions
+  title: 'Universal Gelation of Metal Oxide Nanocrystals via
+
+    Depletion Attractions'
   authors:
   - Camila A. Saez Cabezas
   - Zachary M. Sherman
@@ -688,7 +774,9 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1021/acs.macromol.7b01876
-  title: Equilibrium Dynamics and Shear Rheology of Semiflexible Polymers in Solution
+  title: 'Equilibrium Dynamics and Shear Rheology of Semiflexible
+
+    Polymers in Solution'
   authors:
   - Arash Nikoubashman
   - Michael P. Howard
