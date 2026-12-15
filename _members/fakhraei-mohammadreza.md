@@ -1,7 +1,7 @@
 ---
 name: Mohammadreza Fakhraei
 image: images/fakhraei-mohammadreza.jpg
-role: phd-candidate
+role: phd-alum
 links:
   email: mzf0069@auburn.edu
   google-scholar: 1ulVRxgAAAAJ
@@ -10,8 +10,9 @@ education:
     B.S. in Chemical Engineering
   - K. N. Toosi University of Technology (Tehran, IR),
     M.S. in Chemical Engineering
+  - Auburn University, Ph.D. in Chemical Engineering
 ---
 
-Mohammadreza joined the lab in 2021 and is co-advised by Dr. Chris Kieslich. His
-research is developing surrogate modeling approaches to simulate viral capsid
-self-assembly. 
+Mohammadreza joined the lab in 2021 and was a member until 2026. His
+research developed data-driven (surrogate) models for anisotropic pairwise
+interactions.
