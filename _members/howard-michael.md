@@ -1,7 +1,7 @@
 ---
 name: Michael P. Howard
 image: images/howard-michael.jpg
-role: pi
+role: principal-investigator
 links:
   email: mph0043@auburn.edu
   google-scholar: 1OUdHbQAAAAJ
